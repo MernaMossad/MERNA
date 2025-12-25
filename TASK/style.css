@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #cfe5e8;
+}
+
+.page {
+    width: 80%;
+    margin: auto;
+    background-color: #f7f7f7;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-btn {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #1f3d3f;
+    color: white;
+}
+
+/* Hero */
+.hero {
+   
+    
+    padding: 40px 30px;
+  background-image: url(./WhatsApp\ Image\ 2025-12-22\ at\ 20.39.59_5595cabd.jpg);
+}
+
+.hero-text {
+    width: 50%;
+    color: white;
+   text-align: end;
+    
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.hero-text button {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background-color: #1f3d3f;
+    color: white;
+
+}
+
+.hero-img {
+    width: 50%;
+
+}
+
+/* Sections */
+.section {
+    display: flex;
+    padding: 60px;
+    gap: 40px;
+}
+
+
+
+.text-box {
+    width: 50%;
+    background-color: rgb(231, 220, 220);
+    justify-items: center;
+    align-content: center;
+    
+}
+
+.text-box h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.text-box p {
+    margin-bottom: 20px;
+}
+
+.text-box button {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background-color: #1f3d3f;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+     
+}
+ 
+.text-box2{
+     width: 50%;
+    background-color: rgb(231, 220, 220);
+    justify-items: center;
+    align-content: center;
+}
+
+
+.text-box2 button {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background-color: #1f3d3f;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+     
+}
+
+
+
+
+/* Banner */
+.banner {
+ 
+    text-align: center;
+    padding: 30px 10px;
+    background-image: url(./Screenshot\ 2025-12-22\ 192737.png);
+}
+
+.banner h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #000000ea;
+}
+
+.banner button {
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    background-color: #1f3d3f;
+    color: white;
+}
+
+/* Footer */
+.footer {
+   
+    padding: 20px 20px;
+    background-color: #eee;
+}
+ .foot1{
+    justify-content: right;
+    align-items: center;
+ }
+ .foot2{
+  justify-items: center;
+ }
+ .foot3{
+   justify-items: auto;
+   align-items: center;
+ }
+ .foot4{
+    justify-items: flex-end;
+    
+ }
+ .foot4 button{
+   display: flex;
+   justify-content: flex-end;
+   border-radius: 25px;
+    border: none;
+    background-color: #1f3d3f;
+    color: #f7f7f7;
+    padding: 10px 25px;
+   
+ }
